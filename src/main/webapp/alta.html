@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Alta Hospitalaria</title>
+		<link rel="stylesheet" href="estilos.css"/>
+		<script src="cargarHeader.js"></script>
+		<script src="cargarFooter.js"></script>
+		<script src="validarDni.js"></script>
+	
+	</head>
+	<body>
+		<div id="header"></div>
+		
+		<section>
+			<h1>Alta</h1>
+			<form name="formulario" action="alta" method="POST">
+			
+			<table>
+				<tr>	<td><label for="nombre">Nombre:</label></td>	
+						<td><input type="text" id="nombre">
+				<tr>	<td><label for="apellidos">Apellidos:</label></td>
+						<td><input type="text" id="apellidos">
+				<tr>	<td><label for="dni">DNI:</label></td>	
+						<td><input type="text" id="dni">
+			</table>
+			<input type="button" name="botón" value="submit" onClick="return validar()">
+			
+			
+			</form>
+			
+	<!--	<form>
+			<label for="nombre">Nombre:</label>
+			<input type="text"><br>
+			<label for="apellidos">Apellidos:</label>
+			<input type=text><br>
+			<label for="dni">DNI:</label><input type=text><br>
+			<button>submit</button>
+		</form>
+			 -->
+			 
+		
+		
+		</section>		
+		
+		<div id="footer"></div>
+		
+	
+
+	</body>
+
+
+
+</html>
